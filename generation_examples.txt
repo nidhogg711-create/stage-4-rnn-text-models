@@ -1,0 +1,42 @@
+
+Generated examples with RNN
+Start: what did the
+what did the fish say when it hit the concrete out with the pineapple? because he wanted to transcend dental medication.
+
+Start: why did the
+why did the bicycle fall over? because they're shiftless.
+
+Start: how many people
+how many people are russian.
+
+Start: there was a
+there was a huge turnip at the funeral.
+
+
+Generated examples with LSTM
+Start: what did the
+what did the buddhist refuse novocaine when he hit an octopus.
+
+Start: why did the
+why did the chicken cross the road? to get to the other slide
+
+Start: how many people
+how many people does all like people over my clothes... but you can have windows
+
+Start: there was a
+there was a straight builder......... but they will know, i had a dream in the english language? smiles because there is a dirty new line!
+
+
+Generated examples with GRU
+Start: what did the
+what did the turkey say to the other slide
+
+Start: why did the
+why did the rapper visit the urologist? because it got fired!
+
+Start: how many people
+how many people how does the farmer count into the bathroom a cow? a stern rebuke from the ethics committee, and asked the tooth while the whole and bury jokes about the unemployed.
+
+Start: there was a
+there was a depressed sausage....
+
